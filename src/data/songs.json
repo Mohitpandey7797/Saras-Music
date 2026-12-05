@@ -4228,7 +4228,7 @@
 
 {
   "id": 72,
-  "title": "Arz Kiya Hai",
+  "title": "AK Brother's",
   "artist": "Anuv Jain, Lost Stories",
   "movie": "Coke Studio Bharat",
   "year": 2025,
@@ -5913,6 +5913,425 @@
     },
     {
       "block": "(G) Tere mandiro me maai\n(G) Maine jyot kya jalayi\nHo gaya (D) mere ghar me (G) ujaala"
+    }
+  ]
+},
+
+{
+  "id": 107,
+  "title": "Janam Janam",
+  "artist": "Arijit Singh, Antara Mitra",
+  "movie": "Dilwale",
+  "year": 2015,
+  "scale": "Bm",
+  "capo": 0,
+  "strumming": "D-UDUD-UDU",
+  "content": [
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "(Bm) Janam janam janam\nSaath (Em) chalna yunhi\n(A) Kasam tumhe kasam\nAake (D) milna yahin\nEk (G) jaan hai bhale\nDo (C) badan ho judaa"
+    },
+    {
+      "section": "Pre-Chorus"
+    },
+    {
+      "block": "Meri (F#) hoke hamesha hi (G) rehna\nKabhi na (A) kehna (F#) alvida"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(Bm) Meri subah ho tumhi\nAur (Em) tumhi shaam ho\n(A) Tum dard ho\nTum hi (D) aaraam ho\nMeri (G) duaaon se aati hai\n(C) Bas ye sadaa"
+    },
+    {
+      "section": "Pre-Chorus"
+    },
+    {
+      "block": "Meri (F#) hoke hamesha hi (G) rehna\nKabhi na (A) kehna (F#) alvida"
+    },
+    {
+      "section": "Interlude"
+    },
+    {
+      "block": "(Bm) (Em) (A) (D)\n(G) (C)\n\n(F#) hoke hamesha hi (G) rehna\nKabhi na (A) kehna (F#) alvida\n\n(Bm) (Em) (A) (D)\n(G) (C) (F#) (G) (A) (F#)"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "(Bm) Teri Baahon mein hai mere (Em) dono jahan\n(A) Tu rahe jidhar meri (F#) jannat wahin\n(Bm) Jal rahi agan hai jo yeh (Em) do tarfa\n(A) Na bujhe kabhi meri (F#) mannat yahi\n\nTu meri (Em) aarzoo\nMain teri (D) aashiqui\nTu meri (Em) shayari\nMain (F#) teri mausiki"
+    },
+    {
+      "section": "Verse 4"
+    },
+    {
+      "block": "(Bm) Talab talab talab\nBas (Em) teri hai mujhe\n(A) Nason mein tu nasha\nBanke (D) ghulna yunhi\nMeri (G) mohabbat ka karna\nTu (C) haq ye adaa"
+    },
+    {
+      "section": "Pre-Chorus"
+    },
+    {
+      "block": "Meri (F#) hoke hamesha hi (G) rehna\nKabhi na (A) kehna (F#) alvida\n\nMeri (Bm) subha ho tumhi\nAur (Em) tumhi shaam ho\n(A) Tum dard ho\nTum hi (D) aaram ho\nMeri (G) duaaon se aati hai\n(C) Bas yeh sada\n\nMeri (F#) hoke hamesha hi (G) rehna\nKabhi na (A) kehna (F#) alvida"
+    }
+  ]
+},
+
+{
+  "id": 108,
+  "title": "Vaaste",
+  "artist": "Dhvani Bhanushali",
+  "scale": "C",
+  "capo": 5,
+  "strumming": "D-D-U-U-D-D",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(C)Vaaste jaan bhi doon\nMain (G)gawaa imaan bhi doon\n(Am)Kismaton ka likha (F)mod doon\nBadle (C)mein main tere\nJo (G)Khuda khud bhi de\n(Am)Jannatein, sach kahoon (F)chhod doon"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "Tumse(C) zyada main na jaanu\nTumse(G) khudko main pehchaanu\nTumko(Am) bas main apna maanu(F) mahiya\n\nVaaste(C) jaan bhi doon\nMain (G)gawaa imaan bhi doon\n(Am)Qismaton ka likha (F)mod doon"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "Tere (C)alawa koi bhi khwahish\nNahi (G)hai baaki dil mein\n(Am)Kadam uthaaun jahaan bhi jaaun\n(F)Tujhi se jaaun mil main\n\nTere(C) liye.. mera (G)safar..\nTere (Am)bina.. main jaaun(G) kidhar"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "Tu hi(C) savera mera\nTu hi(G) kinara mera\nTu hi hai(Am) dariya mera\nKhuda ka(F) zariya mera\nTujhi se (C)hota shuru ye mera (G)kaarwan\nTujhi pe (Am)jaake khatam\nYe mera saara(G) jahaan"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "Vaaste jaan bhi doon\nMain gawaa imaan bhi doon\nQismaton ka likha mod doon"
+    }
+  ]
+},
+
+{
+  "id": 109,
+  "title": "Lae Dooba",
+  "artist": "Sunidhi Chauhan",
+  "scale": "D",
+  "capo": 4,
+  "strumming": "D-DU-UDU",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba\n(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "(D)Aisa kyun hota hai\n(Bm)Tere jaane ke baad\n(G)Lagta hai haathon mein\n(A)Reh gaye tere haath\n(Bm)Tu shaamil hai mere\n(Em)Hasne mein, rone mein\n(G)Hai kya koi kami\n(A)Mere paagal hone mein"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba\n(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba"
+    },
+    {
+      "section": "Interlude"
+    },
+    {
+      "block": "(Bm) (G) (Bm) (Em) (A)"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(Bm)Har dafa (G)wahi\n(Em)Jaadu hota hai tu jo (A)mile\n(F#)Ho (Bm)sab sanwar jaata (A)hai\n(Em)Yaara andar (A)mere\n(Em)Ik lamhe mein kitni yaadein ban jaati (G)hai\n(Em)Main itna hasti hoon\n(A)Aankhen bhar aati hai"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba\n(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "(Bm)Fursatein (G)kahaan\n(Em)Aankhon ko hai meri aaj (A)kal\n(F#)Ho (Bm)dekhne mein (G)tujhe\n(Em)Saara din jaaye (A)nikal\n(Em)Aur phir aahista se jab chhu ke tu (G)nikle\n(Em)Teri aanch mein dil mera\n(A)Dheeme dheeme pighle"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba\n(D)Mainu ishq tera (G)lae (D)dooba\n(D)Haan ishq tera (G)lae (D)dooba"
+    }
+  ]
+},
+
+{
+  "id": 110,
+  "title": "Baatein Ye Kabhi Na",
+  "artist": "Arijit Singh",
+  "scale": "Am",
+  "capo": 4,
+  "strumming": "D-DU-UDU",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(Am)Baatein ye kabhi na (Dm)tu bhoolna\n(G)Koi tere khatir (F)hai jee raha\n(Am)Jaaye tu kahin bhi (Dm)ye sochna\n(G)Koi tere khatir (F)hai jee raha"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "(E)Tu jahaan jaaye (F)mehfooz ho\n(E)Tu jahaan jaaye (F)mehfooz ho\n(G)Dil mera maange (F)bas ye (E)duaa\n\n(Am)Baatein ye kabhi na (Dm)tu bhoolna\n(G)Koi tere khatir (F)hai jee raha\n(Am)Jaaye tu kahin bhi (Dm)ye sochna\n(G)Koi tere khatir (F)hai jee raha"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(G)Humdard hai (Em)humdum bhi hai\n(F)Tu saath hai to (G)zinda(C)gi\n(G)Tu jo kabhi (Em)door rahe\n(F)Ye humse ho jaaye (G)ajna(C)bee\n\n(E)Tujhse mohabbat (F)karte hain jo\n(E)Tujhse mohabbat (F)karte hain jo\n(G)Kaise kare hum (F)usko (E)bayaan"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(Am)Baatein ye kabhi na (Dm)tu bhoolna\n(G)Koi tere khatir (F)hai jee raha\n(Am)Jaaye tu kahin bhi (Dm)ye sochna\n(G)Koi tere khatir (F)hai jee raha"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "(G)Jaagi bhi hai (Em)royi bhi hai\n(F)Aankhein ye raaton (G)mein (C)meri\n(G)Kyun har ghadi (Em)milke tujhe\n(F)Lagti rahe bas (G)teri (C)kami\n\n(E)Hum to na samjhe (F)tum hi kaho\n(E)Hum to na samjhe (F)tum hi kaho\n(G)Kyun tumko paake (F)tumse (E)juda"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "(Am)Baatein ye kabhi na (Dm)tu bhoolna\n(G)Koi tere khatir (F)hai jee raha\n(Am)Jaaye tu kahin bhi (Dm)ye sochna\n(G)Koi tere khatir (F)hai jee raha"
+    }
+  ]
+},
+
+{
+  "id": 111,
+  "title": "Judaai",
+  "artist": "Arijit Singh",
+  "scale": "C",
+  "capo": 3,
+  "strumming": "D-DU-UDU",
+  "content": [
+    {
+      "section": "Intro"
+    },
+    {
+      "block": "(C)Ranjhan (Em)dhoondhan main (C)chaleya (Em)\n(Am)Ranjhan (Em)mileya naa (Am)ye (Em)\n(C)Jigraan (Em)vich (C)agan laga (Em)ke (C)Rabba (Em)\n(Am)Lakeeran (Em)vich likh di (C)judaai"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "(C)Kho (Em)gaya, gum (C)ho (Em)gaya\nWaqt se (Am)churaya tha jo (Em)\nApna (Am)banaya tha (Em)\n\n(C)Ho (Em)tera, (C)wo (Em)mera\nSaath (Am)nibhaaya tha jo (Em)\nApna (Am)banaya tha (Em)"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "Chadariya (C)jheeni re (Em)jheeni\nChadariya (C)jheeni re (Em)jheeni\nAankhe (Am)bheeni ye bheeni ye (Em)bheeni\nYaade (Am)jheeni re jheeni re (Em)jheeni"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(C)Aisa bhi kya (Em)milna, (C)saath hoke (Em)tanha\n(C)Aisi kyun (Em)sazaa humne hai (C)paayi, (Em)ranjhana ve\n(C)Phir se mujhe (Em)jeena, (C)tujhpe hai (Em)marna\n(C)Phir se dil ne (Em)di hai ye (C)duhaai, (Em)saajnaa ve\n(C)Lakeeron pe (Em)likh di kyun (Am)judaai (C)"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "(C)Gair sa (Em)hua khud se bhi, (C)na koi mera (Em)\n(C)Dard se (Em)karle chal yaari, (C)dil ye keh raha (Em)\n\nKholu jo (C)baahe (Em)\nBas (C)gham ye simat (Em)rahe hain\nAankhon ke (C)aage (Em)\n(C)Lamhe ye kyun (Em)ghat rahe hain\n(Am)Jaane kaise koi (Em)sehta (G)judaaiyaan"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "Chadariya (C)jheeni re (Em)jheeni\nChadariya (C)jheeni re (Em)jheeni\nAankhe (Am)bheeni ye bheeni ye (Em)bheeni\nYaade (Am)jheeni re jheeni re (Em)jheeni"
+    }
+  ]
+},
+
+{
+  "id": 112,
+  "title": "Sukoon Mila",
+  "artist": "Arijit Singh",
+  "scale": "C",
+  "capo": 2,
+  "strumming": "D-D-UU-D-U",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(C)Mila hoon ab jo (G)tum se\nHai (Em)dil ko mere (Am)kasam se\nSukoon (C)mila, sukoon (Am)mila"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "(C)Tujhe hai paaya (G)rab se\nHai (Em)dil ko mere (Am)kasam se\n(C)Sukoon mila, (Am)sukoon mila\n\nHar (C)pal haseen sa (G)hua hai\n(C)Saanson ko tune (G)chuaa hai\nBadhi (Am)tujhse (C)nazdeekiyaan\nSukoon (G)mila, sukoon (Am)mila (G)"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "(C)Mila hoon ab jo (G)tum se\nHai (Em)dil ko mere (Am)kasam se\nSukoon (C)mila, sukoon (Am)mila (D) (G)"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "Jab se (Bm)juda tujhse (Em)jiya\nChain aur (Am)karaar dil ko (G)mila\nJab se (Bm)juda tujhse (Em)jiya\nChain aur (Am)karaar dil ko (G)mila\nJab bhi (Bm)rahoon sang (Em)tere\nBhuloon har (Am)gham shikwa (G)gila"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "Tere (C)ishq ka hi (G)nasha hai\nMeri (C)rooh tak mein (G)basa hai\nTune (Am)aankhon se jo (C)chua\nSukoon (G)mila, sukoon (Am)mila (G)"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "(C)Mila hoon ab jo (G)tum se\nHai (Em)dil ko mere (C)kasam se\nSukoon (Am)mila (C)\nSukoon (Am)mila (D)"
+    }
+  ]
+},
+
+{
+  "id": 113,
+  "title": "Pee Loon",
+  "artist": "Mohit Chauhan",
+  "scale": "G",
+  "capo": 1,
+  "strumming": "D-DU-UDU",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "Pee (G)loon tere (C)neele neele (Em)naino se (G)shabnam\nPee (G)loon tere (C)geele geele (Em)hothon ki (G)sargam\nPee (C)loon hai (G)peene ka (D)mausam"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "Tere sang (G)ishq taari hai\nTere sang (C)ik khumaari hai\nTere sang (Em)chain bhi mujhko\nTere sang (G)bekaraari hai\n\nTere sang (G)ishq taari hai\nTere sang (C)ik khumaari hai\nTere sang (Em)chain bhi mujhko\nTere sang (G)bekaraari hai"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(G)Tere bin jee nahi lagta\n(Em)Tere bin jee nahi sakta\n(G)Tujpe hai (C)hare maine (D)vaare do (G)jahan\n\nKur(G)baa(C)an mehar(G)baa(C)an\nKe main to (G)kurbaa(C)an\nSun le (C)zaraa (G)\nTera kur(G)baan"
+    },
+    {
+      "section": "Verse 3"
+    },
+    {
+      "block": "(G)Hosh mein rahoon kyun (Em)aaj main\nTu meri (C)baahon mein simti hai\nMujh mein samayi hai (D)yoon\n(G)Jis tarah ki koi (Em)ho nadi\nTu mere (C)seene mein chupti hai sagar tumhara main (D)hoon"
+    },
+    {
+      "section": "Verse 4"
+    },
+    {
+      "block": "Pee (G)loon teri (C)dheemi dheemi (Em)lehron ki (G)chamcham\nPee (G)loon teri (C)saundhi saundhi (Em)sanson ko (G)hardum\nPee (C)loon hai (G)peene ka (D)mausam"
+    },
+    {
+      "section": "Verse 5"
+    },
+    {
+      "block": "(G)Shaam ko miloon jo (Em)main tujhe\nToh bura (C)subah na jaane tu kuch maan jaati hai (D)ye\n(G)Har lamha har gadi (Em)har pehar\nHi teri (C)yaadon se tadpa ke mujhko jalati hai (D)ye"
+    },
+    {
+      "section": "Verse 6"
+    },
+    {
+      "block": "Pee (G)loon main (C)dheere dheere (Em)jalne ka ye (G)gum\nPee (G)loon in (C)gore gore (Em)haanthon se (G)humdum\nPee (C)loon hai (G)peena ka (D)mausam"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "(G)Tere bin jee nahi lagta\n(Em)Tere bin jee nahi sakta\n(G)Tuj pe hai (C)hare maine (D)vaare do (G)jahan\n\nKur(G)baa(C)an mehar(G)baa(C)an\nKe main to (G)kurbaa(C)an\nSun le (C)zaraa (G)\nTera kur(G)baan"
+    }
+  ]
+},
+
+{
+  "id": 114,
+  "title": "Woh Lamhe",
+  "artist": "Atif Aslam",
+  "scale": "Em",
+  "capo": 4,
+  "strumming": "D-DU-UDU",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "Wo (Em)Lamhey, Wo baatein\nKoi na (D)jaane\nThi kaisi (Em)raatein\nHo, (C)barsaatein\nWo bheegi bheegi (D)yaadein\nWo bheegi bheegi (D)yaadein"
+    },
+    {
+      "section": "Verse 1"
+    },
+    {
+      "block": "Na main (Em)jaanu\nNa tu (D)jaane\nKaisa hai ye (Em)mausam\nKoi na (D)jaane\n\nKahi se hai fi(Em)zaa aayi\nGhamon ki dhoop (D)sang laayi\nKhafaa ho ga(C)ye hum\nJuda ho ga(D)ye hum"
+    },
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "Wo (Em)Lamhey, Wo baatein\nKoi na (D)jaane\nThi kaisi (Em)raatein\nHo, (C)barsaatein\nWo bheegi bheegi (D)yaadein\nWo bheegi bheegi (D)yaadein"
+    },
+    {
+      "section": "Verse 2"
+    },
+    {
+      "block": "(Em)Saagar ki, Gehraayi se\nGeh(D)ra hai, Apna pyaar\nSeh(C)raon ki, In hawaon me\nKaise (D)aayegi bahaar\n\nKahan se ye (G)hawa aayi\nGhatayen kaali (D)kyun chaayi\nKhafa ho ga(C)ye hum\nJudaa ho ga(D)ye hum"
+    },
+    {
+      "section": "Outro"
+    },
+    {
+      "block": "Wo (Em)Lamhey, Wo baatein\nKoi na (D)jaane\nThi kaisi (Em)raatein\nHo, (C)barsaatein\nWo bheegi bheegi (D)yaadein\nWo bheegi bheegi (D)yaadein"
+    }
+  ]
+},
+
+{
+  "id": 116,
+  "title": "I Love You",
+  "artist": "Ash King, Clinton Cerejo",
+  "scale": "G",
+  "capo": 4,
+  "strumming": "D-D-U-U-D-D-U-D-U",
+  "content": [
+    {
+      "section": "Chorus"
+    },
+    {
+      "block": "Dil ka yeh (G) kya raaz hai\nJaane (Em) kya kar gaye\nJaise (G) andhero mein tum\n(Em) Chaandni bhar gaye"
     }
   ]
 }
